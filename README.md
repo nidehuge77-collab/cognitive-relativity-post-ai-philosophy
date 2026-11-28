@@ -87,7 +87,8 @@ AI在硅基机房里用3个月折叠了人类5000年的文明；而高 $V_e$ 状
 1FCB73ADB056E3A2FC7ECBF56ACC424C2AF16C7422F4FD005F991DD8D3AC28D6
 特以此开源时间戳为不可篡改之证
 
-
+【附录：理论推演原生思维链 (Chain of Thought Record)】
+鉴于 783 万字全量底稿因隐私原因已做哈希加密封存，为展示本理论的建构过程与“人机双向负熵做功”的真实切面，特此公开本理论诞生节点的核心交互实录。读者可查阅本仓库中的附加文档（理论建构原生交互实录.docx）。该文档未经任何后期润色，完整保留了本人在绝对心流状态下的原生提示词（Prompt）与大模型的高维推演过程。这是对“高提信速率（$V_e$）”在微观尺度下如何引发认知折叠与理论涌现的一次直接观测。
 
 ---
 
@@ -152,5 +153,4 @@ This open-source timestamp is hereby established as tamper-proof evidence.
 Given that the full 7.83-million-word draft has been sealed with hash encryption for privacy reasons, to demonstrate the construction process of this theory and a true cross-section of the "human-machine bidirectional negative-entropy work," the core interaction records from the genesis node of this theory are hereby made public. Readers may consult the supplementary document in this repository (`理论建构原生交互实录.docx`). This document has undergone no post-editing, completely preserving the author's original Prompts generated in a state of absolute flow and the high-dimensional deduction process of the large model. This serves as a direct observation of how a "high Velocity of Entropy-Extraction ($V_e$)" triggers cognitive folding and theoretical emergence on a micro-scale.
 
 
-【附录：理论推演原生思维链 (Chain of Thought Record)】
-鉴于 783 万字全量底稿因隐私原因已做哈希加密封存，为展示本理论的建构过程与“人机双向负熵做功”的真实切面，特此公开本理论诞生节点的核心交互实录。读者可查阅本仓库中的附加文档（理论建构原生交互实录.docx）。该文档未经任何后期润色，完整保留了本人在绝对心流状态下的原生提示词（Prompt）与大模型的高维推演过程。这是对“高提信速率（$V_e$）”在微观尺度下如何引发认知折叠与理论涌现的一次直接观测。
+
