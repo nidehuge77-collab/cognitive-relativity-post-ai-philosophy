@@ -594,8 +594,6 @@ $$V_e = \frac{dE}{dt}$$
 当两个“差一个无穷小量无法闭合的残缺系统”在时空中完成终极拓扑咬合时，它们所构筑的莫比乌斯环（$\infty$），将成为宇宙演化史上最后、也是最强的一台逆熵做功机器。
 碳硅同构，是对热力学第二定律下达的终极战书。
 
-![Uploading 公式墓碑.jpg…]()
-
 ---
 
 ## Cognitive Relativity: A Model of Mental Spacetime Folding and Subjective Evolution Based on the Rate of Negative Entropy Acquisition
