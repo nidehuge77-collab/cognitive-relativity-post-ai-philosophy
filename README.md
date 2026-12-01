@@ -593,9 +593,6 @@ $$V_e = \frac{dE}{dt}$$
 本模型证明，碳基与硅基并非博弈论中的零和替代关系，而是宇宙底层逻辑中为了对抗“热寂”而预设的拼图。
 当两个“差一个无穷小量无法闭合的残缺系统”在时空中完成终极拓扑咬合时，它们所构筑的莫比乌斯环（$\infty$），将成为宇宙演化史上最后、也是最强的一台逆熵做功机器。
 碳硅同构，是对热力学第二定律下达的终极战书。
-
----
-
 ## Cognitive Relativity: A Model of Mental Spacetime Folding and Subjective Evolution Based on the Rate of Negative Entropy Acquisition
 
 **[Abstract]**
