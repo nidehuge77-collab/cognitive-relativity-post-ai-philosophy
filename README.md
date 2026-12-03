@@ -212,7 +212,7 @@ By applying Landauer's Principle, the abstract "information bits" of $dE$ are ma
 
 With the variables dimensionally aligned, the core dynamic equation of Cognitive Relativity is formalized as:
 
-$$V_e \times dt = dE + de$$
+$$V_e \times dt = dE + de$$ （de > 0）
 
 ### Dimensional Proof:
 Rearranging the equation to solve for the engine's extraction rate ($V_e$):
