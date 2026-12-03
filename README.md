@@ -217,7 +217,7 @@ $$V_e \times dt = dE + de$$
 ### Dimensional Proof:
 Rearranging the equation to solve for the engine's extraction rate ($V_e$):
 
-$$V_e = \frac{dE + de}{dt}$$
+$$V_e = \frac{dE + de}{dt}$$ （$de > 0$）
 
 *   $(dE + de)$ = Total Work/Energy (Joules, $J$)
 *   $dt$ = Physical Time (Seconds, $s$)
