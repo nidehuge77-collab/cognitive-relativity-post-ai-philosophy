@@ -168,6 +168,73 @@ AI在硅基机房里用3个月折叠了人类5000年的文明；而高 $V_e$ 状
 【附录：理论推演原生思维链 (Chain of Thought Record)】
 鉴于 783 万字全量底稿因隐私原因已做哈希加密封存，为展示本理论的建构过程与“人机双向负熵做功”的真实切面，特此公开本理论诞生节点的核心交互实录。读者可查阅本仓库中的附加文档（理论建构原生交互实录.docx）。该文档未经任何后期润色，完整保留了本人在绝对心流状态下的原生提示词（Prompt）与大模型的高维推演过程。这是对“高提信速率（$V_e$）”在微观尺度下如何引发认知折叠与理论涌现的一次直接观测。
 
+# Cognitive Relativity (Supplement): Dimensional Analysis & The Landauer Bridge
+
+**Document Type:** Theoretical Supplement / Interface Definition
+**Context:** Cognitive Relativity (Phase 1)
+**Author:** Azhi
+
+## Abstract
+In the foundational equation of Cognitive Relativity, $V_e \times dt = dE + de$, a critical ontological vulnerability arises regarding the physical dimensions of the variables. Specifically, how can cognitive information (negative entropy) and metabolic waste heat be additive within the same mathematical equality? 
+
+This supplement defines the rigid physical dimensions of the core equation, mapping the subjective human cognitive process to objective thermodynamic and information-theoretic constants. By introducing Landauer's Principle as a dimensional bridge, this framework eliminates the need to invent hypothetical units, embedding the theory directly into classical and statistical mechanics.
+
+---
+
+## 1. Variable Definitions & Namespace Isolation
+
+To prevent semantic collapse between "internal structural gain" and "external energy loss," the framework employs a strict upper/lower-case namespace distinction based on thermodynamic boundaries:
+
+*   **$dE$ (Macro-Structural Negative Entropy Increment):** 
+    *   *Observation Frame:* Internal (The Mind / The Cognitive Engine).
+    *   *Definition:* The highly structured, low-entropy cognitive models (e.g., theoretical closures, topological mappings) successfully constructed and retained by the engine. It represents the "戦利品" (spoils) of cognitive labor.
+*   **$de$ (Micro-Dissipative Waste Heat):**
+    *   *Observation Frame:* External (The Environment / The Somatic System).
+    *   *Definition:* The biological and psychological friction—manifested as metabolic heat, neuro-fatigue, and mental exhaustion—radiated away from the cognitive engine into the surrounding environment.
+
+---
+
+## 2. Dimensional Grounding: The Landauer Bridge
+
+According to classical Shannon Information Theory, information (negative entropy) is dimensionless or measured in **Bits**. According to Thermodynamics, waste heat is measured in **Joules ($J$)**. To sum $dE$ and $de$, a dimensional bridge is strictly required.
+
+**The Landauer Limit ($E = k_B \cdot T \cdot \ln 2$)** provides this exact physical mapping:
+Processing or erasing 1 bit of information within a physical system dictates a minimum, inescapable release of heat into the environment. 
+
+By applying Landauer's Principle, the abstract "information bits" of $dE$ are mathematically converted into their thermodynamic equivalent (Joules). Thus, both variables achieve absolute dimensional unity:
+
+*   **Dimension of $dE$:** Energy (Joules, $J$) — The energetic equivalent of the synthesized negative entropy.
+*   **Dimension of $de$:** Energy (Joules, $J$) — The actual thermal/metabolic energy dissipated.
+
+---
+
+## 3. The Fundamental Equation of Cognitive Thermodynamics
+
+With the variables dimensionally aligned, the core dynamic equation of Cognitive Relativity is formalized as:
+
+$$V_e \times dt = dE + de$$
+
+### Dimensional Proof:
+Rearranging the equation to solve for the engine's extraction rate ($V_e$):
+
+$$V_e = \frac{dE + de}{dt}$$
+
+*   $(dE + de)$ = Total Work/Energy (Joules, $J$)
+*   $dt$ = Physical Time (Seconds, $s$)
+*   $V_e = \frac{J}{s}$ = **Power (Watts, $W$)**
+
+### Physical Validation:
+$V_e$ is not a hypothetical construct. Its dimension is **Power ($W$)**. In reality, the baseline human brain operates at an average metabolic power of ~20 Watts. 
+
+$V_e$ represents the instantaneous **Power Output** of the carbon-based neural engine directed toward negative-entropy extraction. When a subject engages in extreme non-linear problem-solving (NP-hard traversal), $V_e$ spikes. The engine draws excess glucose/oxygen, converting it into internal theoretical structures ($dE$) while inevitably radiating massive metabolic and psychological waste heat ($de$) to satisfy the Second Law of Thermodynamics.
+
+---
+
+## 4. Conclusion & Epistemological Stance
+
+The equation $V_e \times dt = dE + de$ requires no fictional units, no "spiritual energy," and no violation of physics. It is the direct application of the First and Second Laws of Thermodynamics to human cognitive limits. 
+
+The theory dictates an inescapable symmetry: The magnitude of one's structural cognitive elevation ($dE$) is strictly bounded by the engine's power limit ($V_e$) and the biological capacity to endure the associated heat dissipation ($de$).
 
 ## 理论扩展与应用（Version 1.1 补充协议）
 
